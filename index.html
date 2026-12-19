@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#110a0b">
+<title>The Museum of Us · Nawaz &amp; Yusra</title>
+<link rel="icon" href="art/moon.svg">
+<link rel="preload" as="font" crossorigin href="type/CormorantGaramond_400Regular.ttf" type="font/ttf">
+<link rel="stylesheet" href="style.css">
+<script src="memories.js" defer></script>
+<script src="story.js" defer></script>
+<script src="bears.js" defer></script>
+<script src="museum.js" defer></script>
+</head>
+<body class="foyer">
+<div id="lights" aria-hidden="true"></div>
+<header>
+<a class="brand" href="#home" aria-label="Nawaz and Yusra, return to entrance">N <i>&amp;</i> Y</a>
+<nav id="quick" aria-label="Main navigation"></nav>
+<nav aria-label="Museum controls">
+<button id="music" type="button" aria-label="Play Udaarian" title="Play Udaarian"><span class="tuneIcon" aria-hidden="true"></span><span class="tuneName">Udaarian</span><span class="waves" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></span></button>
+<button id="motion" aria-pressed="true" title="Toggle motion"></button>
+<button id="rooms" aria-haspopup="dialog"><span class="bars"></span>All rooms</button>
+</nav>
+</header>
+<main id="main"></main>
+<dialog id="panel" aria-labelledby="paneltitle"></dialog>
+<dialog id="viewer" aria-label="Memory viewer"></dialog>
+<audio id="player" src="music/udaarian.mp3" preload="auto" autoplay loop></audio>
+<noscript>Turn on JavaScript to enter our museum.</noscript>
+</body></html>

@@ -1,0 +1,12 @@
+THE MUSEUM OF US
+Nawaz & Yusra
+
+Extract the entire ZIP into a folder and open index.html in a modern browser on your laptop. Keep the subfolders next to index.html. Everything is included and works offline. To edit the website, open that folder in VS Code. No install or terminal needed.
+
+Use Home, Story, Gallery, Hugs or Letter to switch sections. All rooms opens the full list. In Story, use Choose a date to open any of the 18 chapters. The café photo and the later rickshaw ride are dated 27 November 2025. The watch and ring illustration marks 12 June 2026. The two rose memories are on 23 January and 17 March 2026. Use the arrows to move between them. The new café video opens from the 17 March page. In Gallery, use Jump to… to choose a month. Tap a framed photo to see the full memory. Swipe between pictures or use the arrow keys. Udaarian loops and starts when you open the site if your browser allows it. If the browser blocks the music, tap Enter the museum or the Udaarian button. Use that button to pause and resume. Motion starts on. Saved memories stay in the current browser when local storage is available.
+
+The dates on the story pages are your dates. The viewer marks photo dates from the phone folder as Gallery date, which can be later if a picture was shared afterwards. More memories holds the items without reliable dates. The two long films are grouped with the photobooth day.
+
+Edit the milestones, keepsakes and letter in story.js. The gallery index and dates are in memories.js. The navigation is in museum.js and the animation is in bears.js. The styling lives in style.css.
+
+These are personal photos and videos. Share this folder privately only. Anyone with the extracted files can view them.
